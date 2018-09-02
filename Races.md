@@ -9,3 +9,5 @@ Elven civilization is centered in the forests of Eastover, and most elves never 
 Halflings make their homes in the hills and plains, building shires, farming communities, and cities of their own.  They can also be found wherever there are humans, as the two races get along quite well.
 ## Gnome
 In addition to their own civilizations in the forests, mountains, and deserts of the land, the different subspecies of gnome have each found unique partnerships with the other races of Sibia.   Forest gnomes are welcome in the cities and courts of the elves as kindred spirits, helping to guide and care for the natural world.  Rock gnomes share the dwarven forges, crafting unique gadgets and lending their skills.  And an encounter with desert gnomes is a great blessing in the sandy wastes of Sothron.
+## Other 
+Goliath tribes roam the peaks of the Si
