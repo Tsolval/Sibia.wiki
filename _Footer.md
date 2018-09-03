@@ -1,1 +1,1 @@
-<span style="text-align: center">The Continent of Sibia Wiki</span>
+<center>The Continent of Sibia Wiki</center>
