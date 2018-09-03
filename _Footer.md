@@ -1,1 +1,1 @@
-<center>The Continent of Sibia Wiki</center>
+The Continent of Sibia Wiki
