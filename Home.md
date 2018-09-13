@@ -20,3 +20,6 @@ Welcome to the Sibia wiki!
 ## People
 * [[Races]]
 * [[The Sibian Council|Council]]
+
+## Other
+* [[Calendar]]
