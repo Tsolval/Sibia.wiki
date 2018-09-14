@@ -1,0 +1,41 @@
+h1. The Sibian Calendar
+
+When the Sibian Council was created, scholars of the time created a unified Sibian calendar, which started in year 0.  While some races and nations use different names for some of the elements, the basic structure remains the same all over Sibia.  The names presented here are used, or at least understood, across the majority of the five nations.
+
+There are 365 days in a year, divided into 12 months and 5 holidays.  Each month contains 3 weeks (ten-days) which contain 10 days each. 
+
+h2. Era
+
+The current era in the Sibian Calendar is known as the Era of the Council (CE).  This era is marked by a series of treaties between the warring nations of Sibia which resulted in the formation of a council of leaders from each of the nations of Sibia and the creation of this calendar.
+
+The era before the creation of this calendar is now known as Before the Council (BC).
+
+h2. Months
+
+There are 12 months in a year, each of which is 30 days long.  They are:
+
+|_. Winter |_. Spring |_. Summer |_. Fall    |
+| 1. Glede | 4. Tiune | 7. Junir | 10. Sumes |
+| 2. Hacus | 5. Asers | 8. Akmes | 11. Okant |
+| 3. Vakul | 6. Ibris | 9. Uther | 12. Elyon |
+
+h2. Weeks
+
+There are three weeks (ten-days) in each month that are ten days long, comprising the 30 days in each month.
+
+|_\10. Days of the Week |
+| Moonsday | Sunsday | Earthsday | Tyrsday | Windsday | Mystrasday | Watersday | Tormsday | Firesday | Oghmasday |
+
+h2. Holidays
+
+There are 5 holidays in a year.  Each holiday takes place between the months, rather than being contained within them, and are not always the same length.  Occasionally, when scholars and leaders decree it to be so, one of the four main holidays will be extended for a second day, called a tine.
+
+The following table contains the holiday, the month it follows, the month it precedes, and the name of the second day, when it occurs.
+
+|_. Holiday      |_. Follows |_. Precedes |_. Second Day    |
+| Midwinter      | Glede     | Hacus      | Midwinterstine  |
+| Beltane        | Tiune     | Asers      | Beltine         |
+| Midsummer      | Junir     | Akmes      | Midsummerstine  |
+| Highharvestide | Uther     | Sumes      | -               |
+| Samhain(Sowain)| Sumes     | Okant      | Samhine(Sowine) |
+
