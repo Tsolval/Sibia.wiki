@@ -52,3 +52,8 @@ The following table contains the holiday, the month it follows, the month it pre
 | *Highharvestide*  | Uther     | Sumes      | -               |
 | *Samhain(Sowain)* | Sumes     | Okant      | Samhine(Sowine) |
 
+h2. The Sibian Calendar Online
+
+Click "here":calendar view a working copy of "The Sibian Calendar":calendar on fantasy-calendar.com.
+
+[calendar]https://fantasy-calendar.com/calendar?action=view&id=931b7dddfcfb80f7381118b6ff06d576
