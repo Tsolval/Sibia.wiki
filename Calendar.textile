@@ -21,10 +21,23 @@ There are 12 months in a year, each of which is 30 days long.  They are:
 
 h2. Weeks
 
-There are three weeks (ten-days) in each month that are ten days long, comprising the 30 days in each month.
+There are three, ten day long weeks (ten-days) in each month.  Thus every month has 30 days.
 
-|_\10. Days of the Week |
-| Moonsday | Sunsday | Earthsday | Tyrsday | Windsday | Mystrasday | Watersday | Tormsday | Firesday | Oghmasday |
+h2. Days
+
+Most of the 10 days are named for some aspect of reality associated with one of the gods or realms of importance in such a way that it does not offend members of the other races or tribes.  The peoples of Sibia are free to associate each day with whichever deity or power they wish.  A few of the days, however, are named in honor of some of humankind's best-loved deities, which the elder races have allowed for the sake of peace.
+
+|_. Day of the Week |_. Associated with |
+| *Moonsday* | The moon; Selûne, goddess of the moon |
+| *Sunsday* | The sun; Lathander, god of dawn and renewal; Amaunator, god of the sun |
+| *Earthsday* | Earth; Grumbar, god of earth |
+| *Tyrsday* | Justice; Tyr, god of justice |
+| *Windsday* | Wind; Akadi, goddess of air |
+| *Mystrasday* | Magic; Mystra, goddess of magic; Azuth, god of wizardry |
+| *Watersday* | Water; Istishia, god of water |
+| *Tormsday* | Courage; Torm, god of courage |
+| *Firesday* | Fire; Kossuth, god of fire |
+| *Oghmasday* | Knowledge; Oghma, god of knowledge |
 
 h2. Holidays
 
@@ -32,10 +45,10 @@ There are 5 holidays in a year.  Each holiday takes place between the months, ra
 
 The following table contains the holiday, the month it follows, the month it precedes, and the name of the second day, when it occurs.
 
-|_. Holiday      |_. Follows |_. Precedes |_. Second Day    |
-| Midwinter      | Glede     | Hacus      | Midwinterstine  |
-| Beltane        | Tiune     | Asers      | Beltine         |
-| Midsummer      | Junir     | Akmes      | Midsummerstine  |
-| Highharvestide | Uther     | Sumes      | -               |
-| Samhain(Sowain)| Sumes     | Okant      | Samhine(Sowine) |
+|_. Holiday         |_. Follows |_. Precedes |_. Second Day    |
+| *Midwinter*       | Glede     | Hacus      | Midwinterstine  |
+| *Beltane*         | Tiune     | Asers      | Beltine         |
+| *Midsummer*       | Junir     | Akmes      | Midsummerstine  |
+| *Highharvestide*  | Uther     | Sumes      | -               |
+| *Samhain(Sowain)* | Sumes     | Okant      | Samhine(Sowine) |
 
