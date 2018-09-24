@@ -11,6 +11,8 @@ The Elvish races of [[Eastover]] claim that they are engaged in a constant strug
 
 Magical crimes and incidents all over the continent are investigated and policed by the much-esteemed "Watch-men" - specialists from a magical law enforcement branch of [[The Crystal Kingdom]], called The Watch.  These talented people are highly-trained and well-educated by the magisters of [[Glimmerstrand Academy]], the great magical school at the heart of The Crystal Kingdom.
 
+The Watch has been investigating an increasing number of incidents caused by a group calling themselves The Red Wizards.  These wizards, led by a lich known as Szass Tam, believing that their power entitles them to rule Sibia, have been behind several attempts to undermine the governments of Sibia and gain power for themselves.
+
 In addition to these external threats, roaming bands of orcs, goblin tribes, kobold clans, and similar threats are a constant plague on every nation. 
 
 Members of [[The Adventurer's League]], which has a guild hall in every capitol city, is often contracted to deal with these and many other threats.
