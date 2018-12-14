@@ -1,5 +1,7 @@
 # Rivergate Ward
-The poorest citizens in the outer city live near Rivergate Ward.  The docks can be accessed by exiting Rivergate and taking the elevators down to the docks.
+The poorest citizens in the outer city live near Rivergate Ward.  The ward smells strongly of fish, and beggars and thieves are prevalent.  A heavy contingent of guard patrols The Sailor's Quarter, including Rivergate Ward.
+
+The docks can be accessed by exiting Rivergate and taking the elevators down to the docks.
 
 ## Inner Sunwise
 [[The Broken Drum]] - a cheap, but respectable inn.
