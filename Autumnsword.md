@@ -15,3 +15,12 @@ These wards were originally built to be identical - four wards with gardens, fou
 | Wysarel Ward, Moonwise | Bargrim Ward, Moonwise | Gwynlyn Ward, Moonwise | Mystbera Ward, Moonwise |
 | Southgate Ward         | Rivergate Ward         | Northgate Ward         | Autumnshead Ward        |
 | Bargrim Ward, Sunrise  | Gwynlyn Ward, Sunwise  | Mystbera Ward, Sunwise | Wysarel Ward, Sunwise   |
+
+* [[Autumnshead Ward]]
+* [[Mystbera Ward]]
+* [[Northgate Ward]]
+* [[Gwynlyn Ward]]
+* [[Rivergate Ward]]
+* [[Bargrim Ward]]
+* [[Southgate Ward]]
+* [[Wysarel Ward]]
