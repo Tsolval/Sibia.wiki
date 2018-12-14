@@ -10,13 +10,8 @@ Outer Autumnsword is physically divided into 8 wards, separated by walls.  Each 
 If you stand on this street and face the peak, travel to your left is said to be sunwise, and travel to your right is said to be moonwise.  Streets run between the outer and inner sections of each ward, dividing them further into sunwise and moonwise wards.  Thus, each ward is quartered into a sunwise inner ward, a moonwise inner ward, a moonwise outer ward, and a sunwise outer ward.
 These wards were originally built to be identical - four wards with gardens, four without.  However, over time, the character of the wards themselves has changed based on the activities that occur there, until the city was unofficially divided into rough quarters based around perception.
 
-
-The wards are:
-* Autumnshead Ward
-* Mystbera Ward
-* Northgate Ward
-* Gwynlyn Ward
-* Rivergate Ward
-* Bargrim Ward
-* Southgate Ward
-* Wysarel Ward
+| The Trade Quarter      | The Sailor's Quarter   | The Guild Quarter      | The Noble Quarter       |
+| ---------------------- | ---------------------- | ---------------------- | ----------------------- |
+| Wysarel Ward, Moonwise | Bargrim Ward, Moonwise | Gwynlyn Ward, Moonwise | Mystbera Ward, Moonwise |
+| Southgate Ward         | Rivergate Ward         | Northgate Ward         | Autumnshead Ward        |
+| Bargrim Ward, Sunrise  | Gwynlyn Ward, Sunwise  | Mystbera Ward, Sunwise | Wysarel Ward, Sunwise   |
