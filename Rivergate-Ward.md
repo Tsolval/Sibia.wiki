@@ -1,4 +1,4 @@
-###### [[Sibia]]>[[Autumnsword]]>[[Rivergate Ward]]
+###### [[Sibia]]>[[Autumnsword]]
 
 The poorest citizens in the outer city live near Rivergate Ward.  The ward smells strongly of fish, and beggars and thieves are prevalent.  A heavy contingent of guard patrols The Sailor's Quarter, including Rivergate Ward.
 
