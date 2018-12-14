@@ -12,8 +12,8 @@ These wards were originally built to be identical - four wards with gardens, fou
 
 | The Trade Quarter          | The Sailor's Quarter       | The Guild Quarter          | The Noble Quarter           |
 | -------------------------- | -------------------------- | -------------------------- | --------------------------- |
-| [[Wysarel Ward]], Moonwise | [[Bargrim Ward]], Moonwise | [[Gwynlyn]] Ward, Moonwise | [[Mystbera]] Ward, Moonwise |
-| [[Southgate Ward]]         | [[Rivergate Ward]]         | [[Northgate]] Ward         | [[Autumnshead]] Ward        |
-| [[Bargrim Ward]], Sunrise  | [[Gwynlyn Ward]], Sunwise  | [[Mystbera]] Ward, Sunwise | [[Wysarel]] Ward, Sunwise   |
+| [[Wysarel Ward]], Moonwise | [[Bargrim Ward]], Moonwise | [[Gwynlyn Ward]], Moonwise | [[Mystbera Ward]], Moonwise |
+| [[Southgate Ward]]         | [[Rivergate Ward]]         | [[Northgate Ward]]         | [[Autumnshead Ward]]        |
+| [[Bargrim Ward]], Sunrise  | [[Gwynlyn Ward]], Sunwise  | [[Mystbera Ward]], Sunwise | [[Wysarel Ward]], Sunwise   |
 
 ### The Docks
