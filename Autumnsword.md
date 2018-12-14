@@ -1,4 +1,4 @@
-###### [[Sibia]]
+###### [[Sibia]]>[[Westfell]]
 This dwarven city is the capital of Westfell and the home of its ruling house.
 
 ## Layout
