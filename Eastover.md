@@ -1,11 +1,12 @@
-# Eastover, to the East
+###### [[Sibia]]
+## Eastover, to the East
 Larmalosmar is the lush, green, "Rich Forest Home" of the elves.  The forest covers the entire nation and Elvish cities are build around the largest trees of the forest.  Winds from the Lalyn Ocean help establish a moderate climate and pleasant showers in the spring.  The forest, a lush green in the spring and summer, blooms into a beautiful array of colors in the fall and winter paints the trees of the north with a white highlight.  The weather warms slightly to the south, lengthening the colors of fall.
 
-## People of Eastover
+### People of Eastover
 High Elves build beautiful houses of stone and wood around great trees of the forest.  Their buildings are highly decorated and covered with colorful plants and trees.  Wood Elves build their homes on the trunks and branches of massive conifers, living high off the floor of the forest.  Forest Gnomes and halflings, make their homes in hollowed out hills and under the roots of trees, with plenty of windows to let in the dim light of the forest.  They regard the elves and other good fey creatures as their allies, and work to protect their forest home.  Firbolg tribes also make their homes beneath the trees, their gentle, peaceful generosity a boon to the people and creatures of the wood.
 
-## Government of Eastover
+### Government of Eastover
 The land of Eastover is headed by Queen Sharaera Ilithyra of the House of Ilithyra, a distinguished high elf family.  It was this House that put forth the three principles: "protect the forest", "share the bounty of the forest", and "protect your neighbor as you would protect yourself".  So long as they follow the three principles, any people making their home in the forests of Eastover are free to rule themselves.  Each community has its own system of government, be it the tribal Firbolg, the gerontocratic wood elves, or the democratic gnomes.
 
-## Cities of Eastover
+### Cities of Eastover
 Springdale, the capitol of Eastover, and the seat of Her Highness, Queen Sharaera Ilithyra, House of Ilithyra, Queen of the Forest by will of its people, is the only place in Eastover that humans would call a city.  It's high walls and buildings made of stone and wood make it stand out among the trees of the surrounding forest.  Other communities are spread throughout the land, blending in with the tall trees.  High elf, human and halfling communities build houses of mud, brick, stone, and wood on the forest floor, while wood elf communities tend to live high in the boughs and branches of the trees.  Forest gnomes carve their houses from the hills themselves, such that larger creatures might not even know they were there.  Nomadic tribes of firbolg, human, and halfling make their way through the forests, sleeping in their tents and wagons.
