@@ -1,4 +1,4 @@
-[[Sibia]]/[[Autumnsward]]/[[Rivergate]]
+[[Sibia]]/[[Autumnsword]]/[[Rivergate Ward]]
 
 ## Location
 In Sailor's Ward, Rivergate, Inner Sunwise, north of an outcrop of carved stone. It stands adjacent to the simple home of a female human named Efril Corby.
