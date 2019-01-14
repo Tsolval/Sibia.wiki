@@ -1,5 +1,6 @@
 ###### [[Sibia]]>[[Westfell]]
 This dwarven city is the capital of Westfell and the home of its ruling house.
+![Autumnsward Layout, Outer City](https://github.com/Tsolval/Sibia/blob/master/images/Autumnsward.png)
 
 ## Layout
 The portion that outsiders recognize as Autumnsword is a ring of roads, walls, and buildings several miles across, built around the peak of the mountain.  The real heart of the city, however, is in the heart of the mountain.  
