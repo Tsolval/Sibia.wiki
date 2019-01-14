@@ -1,4 +1,4 @@
-###### [[Sibia]] 
+###### [[Home]]>[[Sibia]]
 ## Nothron, to the North
 Nothron is a land of large, grassy plains that morph into gentle rolling hills as one approaches the Stonespire mountains to the west.  It has a moderate climate and above average rainfall, though every few years delivers massive storms from the north, bringing extremely high winds, massive waves, and torrential rain.  Nomadic tribes avoid these storms and homes are either sturdily built out of the path of the resulting floods and mudslides, or are rebuilt after the fact.
 
