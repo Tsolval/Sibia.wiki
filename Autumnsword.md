@@ -13,7 +13,7 @@ A river courses beneath the mountain, from which water is drawn, used, and retur
 [[The Docks]] are reachable by elevator from Rivergate.  
 
 ### Outer Autumnsword
-<a href="../images/Autumnsword.png"><img src="../images/Autumnsword.png" align="left" width="50%" /></a>
+<a href="https://github.com/Tsolval/Sibia/wiki/images/Autumnsword.png"><img src="https://github.com/Tsolval/Sibia/wiki/images/Autumnsword.png" align="left" width="50%" /></a>
 Outer Autumnsword is physically divided into 8 wards, separated by walls.  Each wall contains a single gate which can be closed against fires or assault.  A single street runs through the center of the entire city, linking each ward through these gates, and dividing the city into inner wards and outer wards.
 
 If you stand in a ward and face the peak, travel to your left is said to be sunwise, and travel to your right is said to be moonwise.  Streets run lengthwise between the outer and inner sections of each ward, dividing them further into sunwise and moonwise wards.  Thus, each ward is quartered into a sunwise inner ward, a moonwise inner ward, a moonwise outer ward, and a sunwise outer ward.
