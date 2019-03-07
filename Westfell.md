@@ -1,4 +1,4 @@
-###### [[Sibia]]
+###### [[Home]]>[[Sibia]]
 ## Westfell, to the West
 The towering, snow-capped peaks of the Stonespire mountain range characterize the region of Sibia known as Westfell. Cool, wet winds blow in from across The Gelid Sea, dropping their moisture on the coast and mountains.  It's almost always raining or snowing in these lands and the mountains are perpetually white-capped.  Winters along the coast and in the mountains are long, cold, and harsh, while the summers are cool and damp.  The people have adapted by raising sheep and goats for their wool and furs and hunting whale and seal for their oils, which they burn for heat.  In addition, the dwarves have taught the peoples of Westfell how to build houses from stone warmed by sun and hearth.  On the east side of the mountains, however, temperatures are warmer and the rainfall is average.  
 
@@ -12,7 +12,7 @@ This mountainous region of Sibia is led by the [[King Toregrom Stonechild]], a D
 * The largest city in Westfell, [[Autumnsword]], which has been the capitol and home of the royal dwarven line for centuries now extends well outside the mountain confines in which it began.  It is home to members of every race in Westfell..  
 * [[Kern Darihm]] is a dwarven and gnomish city known for its fantastic mechanisms and metal work.  
 * [[Cliffport]] is the largest port city and is a major trade hub for the kingdom. 
-* [[Wintersford]] is a small, human and gnomish trading town most notable for the system of locks that helps boats navigate around a portion of the river that has been forced underground by some ancient cataclysm.  
+* [[Wintersford]] is a small, human and gnomish trading town along the Kodiak Rill.  It is most notable for the system of locks that helps boats navigate around a portion of the river that has been forced underground by some ancient cataclysm.  
 * [[Whiteshire]] is a hobbit settlement noted for its wine, fine tobacco, and for being the home of Westfell's most famous storyteller.  
 * [[Draksis City]] is the fortified mountain retreat and home of the Dragonborn.
 * [[Kodiak Keep]] is a fort town among the peaks of the Stonespire mountains which guards an important pass.

@@ -1,4 +1,4 @@
-###### [[Sibia]]
+###### [[Home]]>[[Sibia]]
 ## Sothron, to the South
 The forests of Sothron are being slowly swallowed by a sea of sand as trees are cut down, hauled away, and milled into lumber for ships, boats, docks, homes and other buildings.  Rains come infrequently to the area, exacerbating the problem, and when it does it either evaporates quickly away or gathers in rare, natural cisterns where features of the earth guard against the ravages of the winds.  These few oases dotting the ever-changing landscape are sites of new beginnings, as those unfortunate enough to have been uprooted by shifting dunes and deadly sandstorms build new homes of mud and brick near these placid pools.
 

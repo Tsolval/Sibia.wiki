@@ -1,4 +1,4 @@
-###### [[Sibia]]
+###### [[Home]]>[[Sibia]]
 ## The Crystal Kingdom, at the Heart
 Protected from the elements by the mountains of the west and the forests of the east, the climate of the Crystal Kingdom is moderate and comfortable.
 ### Government of Crystal Kingdom
