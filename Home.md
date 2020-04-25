@@ -9,6 +9,7 @@ Welcome to the Sibia wiki!
 * [[Sothron]]
 * [[Eastover]]
 * [[The Crystal Kingdom]]
+* [[Niodrubis, The Black Domain]]
 
 ## Cities
 * [[Winterkeep]]
