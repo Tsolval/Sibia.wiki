@@ -22,5 +22,9 @@ Welcome to the Sibia wiki!
 * [[Races]]
 * [[The Sibian Council|Council]]
 
+## History
+* [[A Brief History of the Five Nations]]
+* [[The Never-ending War]]
+
 ## Other
 * [[Calendar]]
