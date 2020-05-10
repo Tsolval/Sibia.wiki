@@ -25,7 +25,7 @@ Throughout the centuries long conflict, allegiances changed many times.  Shiftin
 
 ### Roles of Various Races in the War
 #### Humans
-The human invasion and the heightened emotions that come with their shorter lives are usually given the most credit for beginning the war.  And certainly, humans were at the epicenter of every one of the deadliest battles over the course of the conflict. 
+The human invasion and the heightened emotions that come with their shorter lives are usually given the most credit for beginning the war.  And certainly, humans were at the epicenter of every one of the deadliest battles over the course of the conflict. For the purposes of this history, "humans" includes all the human variants, including half-orc, half-elf, and tiefling.
 
 #### Spikvah (Dragonborn)
 The Spikvah were the first race to declare open war on another during this conflict.  They were eventually driven from their lands in the center of Sibia by an overwhelming, aggressive, and unexpectedly capable human force.  They retreated to the west where they were protected and offered a new mountain home by their allies, the dwarves.  They were decimated in the conflict against the humans and then brought to near extinction in the ensuing conflict for their new home against the giants and their kin.  As a result, the Spikvah were forced to abandon their culture in order to survive, and eventually abandoned their name as well, now calling themselves simply dragonborn.  
@@ -35,9 +35,14 @@ Today the dragonborn are in a strange sort of dual relationship with the world a
 #### Elves 
 The elves were the last race to enter the war, only joining in retaliation against trespasses and provocations against their forest and people.  They waged war against both the Nothron and Sothron forces as well as occasional strikes against the dwarves and some of the wilder races that became caught up in the war.
 
+#### Gnomes and Halflings
+Neither of these small, innocent races were ever immediate targets in the over 400 year conflict.  Some of their villages were even well known neutral territories and offered food, shelter, and medical aid to all.  But some villages were wiped out, causing both races to migrate across the continent.  Many Halflings who found themselves without a home took to a nomadic lifestyle, piling into caravans and boats and traveling from one place to the next.  Gnomes who found themselves driven from their traditional homes in the Elven forests often took up a life of adventure, and adventures were easy to find in this time of conflict.  Many gnomes found new homes for themselves in forests across Sibia and a few discovered that they were well suited for life in the hills and mountains of the west as well.  While most of their peoples did what they could to keep neutral, a few especially brave gnomes and halflings joined up to fight alongside their human, elven, and dwarven friends.
+
+#### Other Races
+No civilized race in Sibia was left untouched by the war.  Orcs, goblinoids, and other war-like races took the opportunity to spread their own chaos and madness, attacking all settlements equally.  Territorial races such as lizardfolk, kobolds, and giants of all types defended their homes against invasion and hired themselves out as bounty hunters and mercenaries.  
+More rare races got involved or avoided the continent as their consciences dictated.
 
 ### End of the War
-
 The war waged on with no end in sight until one mage - a young human Wizard by the name Thelar Eaglewind - took up the task of ending it.  He recruited several adventurers from each of the warring parties who agreed that the war needed to end.  His party included a human warrior named Stonven Freetail from a Nothron Tribe, a dwarven cleric named Therdek Stonechild, a human pirate named Kala Lightbraid, and an elven princess named Sharaera Ilithyra.  Thelar had invented a spell that would quell the spark of war in the peoples of Sibia, but needed to prepare several anchors in order for the spell to spread across the continent and persist long enough to take effect.  So he and his band of revolutionaries traveled from kingdom to kingdom pulling threads, gaining allies, restructuring governments and setting the stage for his spell to take effect.  Once his spell was cast, and the desire for war had subsided, Thelar and his friends each returned to their own countries to lead their respective people toward a future of peace and prosperity.
 
   The remnants of the Spikvah, forced to abandon much of their culture, still dwell in the Stonespire mountains.  In the modern day, they no longer think of themselves as Spikvah but are just the dragonborn.  They have a strange relationship with the world around them, being both guests in the land of the dwarves and at home in the mountains, they are simultaneously an independent people and sworn vassals of the dwarven king.  
