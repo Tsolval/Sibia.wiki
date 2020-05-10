@@ -1,0 +1,8 @@
+Before the humans came, the continent of Sibia was populated mostly by the older races.  Dwarves and Halflings made their homes in the mountains and hills of the west, Elves and Gnomes inhabited the forests of the east, and the Spikvah covered the central plains that are now known as The Crystal Kingdom.
+
+The first humans came to Sibia from far away lands to the south, braving the dangerous waters of the Korange Expanse to flee persecution, famine, and war.  As they began to spread northward, the humans were welcomed warmly by the Spikvah, Gnomes, and Halflings.  Elves and Dwarves regarded this human invasion with aloof and guarded interest.
+
+The humans began to establish settlements, aided mainly by the Spikvah, who helped them find promising areas for fishing, mining, and agriculture in exchange for trade.  In a relatively short time, human civilization grew and their population exploded.  Humans could now be found everywhere from the beaches of the Korange Expanse to the cliffs of the Cerulis Strait, and were beginning to expand east and west.
+
+As human influence spread across the continent, their names for the land became more common and other races began to use the names Sothron and Nothron - literally meaning Land to the South and Land to the North - to describe great swaths of land in the Sibian continent.  The terms Elvron and Dwathron did not catch on so readily.
+But human civilization was splintered and divided.  They divided the continent into Humans north of the Rippling Run adapted to the lifestyles of the nomadic Centaurs who claimed dominion over the area.  Humans to the south set up a large number of small kingdoms
