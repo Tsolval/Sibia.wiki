@@ -2,7 +2,7 @@ Welcome to the Sibia wiki!
 
 ## Continent
 * [[The Continent of Sibia|Sibia]]
-
+* [[The Continent of Chemira|Chemira]]
 ## Nations
 * [[Nothron]]
 * [[Westfell]]
