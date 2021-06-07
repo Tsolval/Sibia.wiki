@@ -1,0 +1,4 @@
+# The Continent of Chemira
+## The Land of Sand and Ice
+The land of Chemira is roughly 2,000 square miles, divided in half between an icy cold tundra as [[Cher]] which is divided into three different states excluding [[The Muted Plains]] that covers nearly a fourth of Cher and is right in the middle between [[WindWatch]] and [[Frosthelm]] with [[Ycebarrow]] to the west. The western half of Chemira is called [[Sushlilvy]] that is divided into four territories. [[The Hot Fields]], [[The Parched Prairie]]. [[The Yelling Grasslands]], and the [[The Red Barrens]]
+In the most center part of the continent is the most hospitable zone of the entire area stuck between both the arid air of Sushlilvy and the icy winds of Cher. That area is known as [[The Rift]] that homes the three largest and boisterous cities  
