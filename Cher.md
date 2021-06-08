@@ -1,0 +1,3 @@
+# Cher
+## The Land Ruled By The Strong
+Cher is located east of The Rift and is an icy desolate wasteland of tundra with few hospitable areas. Split into three states; [[Windwatch]], [[Frosthelm]], and [[Ycebarrow]]. In between those three states there lies [[The Muted Plains]], the most treacherous area covered in crevasses miles deep, mountains covered in ice and snow on the brink of causing a disaster.  
