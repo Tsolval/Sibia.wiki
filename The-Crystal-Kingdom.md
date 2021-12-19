@@ -1,5 +1,5 @@
 ###### [[Home]]>[[Sibia]]
-## The Crystal Kingdom, at the Heart
+## Grethia, The Crystal Kingdom, at the Heart
 Protected from the elements by the mountains of the west and the forests of the east, the climate of the Crystal Kingdom is moderate and comfortable.
 ### Government of Crystal Kingdom
 The Crystal Kingdom is lead by [[King Thelar Eaglewin]], the Head Magister of Glimmerstrand Academy, and a great human wizard.  His word is as law both in his academy and within the city that bears its name.  Other communities of the land are also lead by magic users of one sort or another, and magic is the political currency of choice in the kingdom.  Thelar has command of The Watch, a law enforcement branch that specializes in fighting crime involving magic in every nation of Sibia.
