@@ -6,7 +6,7 @@ The hierarchy of the Admiralty works as follows:
 
 The kingdom is lead by the High Admiral, to whom the majority of Fleet Admirals owe fealty or friendship.  There is only ever one High Admiral in the Fleet.  
 
-Fleet Admirals, are both the advisers to and the hands of the High Admiral.  There can only be 7 Fleet Admirals at any one time.  A Fleet Admiral is raised from the ranks of Admiral, after a confirmation hearing, when there is an opening or when an Admiral is recommended by a Fleet Admiral or the High Admiral as being more suitable for Fleet Admiral than another.
+[[Fleet Admirals]], are both the advisers to and the hands of the High Admiral.  There can only be 7 Fleet Admirals at any one time.  A Fleet Admiral is raised from the ranks of Admiral, after a confirmation hearing, when there is an opening or when an Admiral is recommended by a Fleet Admiral or the High Admiral as being more suitable for Fleet Admiral than another.
 
 An Admiral is a captain or commodore to whom fealty is owed by another captain or commodore.  Fealty can be earned by impressing a captain enough that they swear fealty willingly or by buying the fealty of another, usually by purchasing more of the other's debt than they can repay.
 
