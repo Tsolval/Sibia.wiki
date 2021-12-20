@@ -1,8 +1,10 @@
 # Fleet Admirals of Summerglen
 There are seven fleet admirals of Summerglen. They are:
 
-## Fleet Admiral (first name) de Mowbray
-Highest ranking individual in the Cathedral of Tempus.
+## Fleet Admiral Cedric de Mowbray
+Highest ranking individual in the Cathedral of Tempus.  The Cathedral is the largest religious body in Summerglen, comprising a fleet of missionaries, explorers, and religious warriors devoted to spreading both the word of Tempus and the influence of Summerglen.  Because of their political power, the head of their order is almost invariably a fleet admiral, leading to a long chain of succession with few breaks.  de Mowbray is the latest in a line of admiral-priests to serve as one of Summerglen's leaders.
 
 ## Fleet Admiral Athanasius Colechild
-The Mosasat of Summerglen.  A powerful, undead individual who measures the date of his undeath at the exact moment the endless war was ended.  He maintains a close watch over the other undead civilizations in Sothron, and has developed peace treaties between the civilizations of Xicu-Ra-Neb-Ma, lord of the undead city of Izer, and Admiral Baldassarre Muratreis, leader of an undead fleet of seafaring vessels.
+A phenomenally wealthy merchant, businessman, and financier.  He has been a fleet admiral for longer than his comparatively youthful appearance would seem to indicate.  Unknown to most of Summerglen, Colechild is undead, and has been for hundreds of years.  He measures the date of his undeath at the exact moment the Endless War was ended.  Because of the strange circumstances of his undeath, he maintains much more of his humanity than most of his kind.  He has combined the ambition and adaptability of the living with the longevity and patience of the undead to rise to his position of power.  His nature is something of an open secret among the highest ranks of the Admiralty.
+
+Aside from shaping Summerglen's economy, he works in the shadows to protect Summerglen from the legions of undead populating the deserts and seas of Sothron.  In the eyes of the dead, he is the Masasat, the only ruler of Summerglen they acknowledge.  He has developed peace treaties between the civilizations of Xicu-Ra-Neb-Ma, lord of the undead city of Izer, and Admiral Baldassarre Muratreis, admiral of the Undying Fleet, an armada of ghosts ships that numbers in the thousands.
